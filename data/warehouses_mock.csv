@@ -1,0 +1,21 @@
+WarehouseId,City,Capacity
+B0-1,Atlanta,Medium
+B0-2,Chicago,High
+B0-3,Dallas,Medium
+B0-4,Phoenix,Low
+B0-5,Seattle,High
+B1-1,New York,High
+B1-2,Los Angeles,High
+B1-3,Chicago,Medium
+B1-4,Houston,Medium
+B1-5,Phoenix,Low
+B2-1,New York,High
+B2-2,Los Angeles,High
+B2-3,Chicago,Medium
+B3-1,"New York, NY",High
+B3-2,"Chicago, IL",Medium
+B3-3,"Los Angeles, CA",High
+B3-4,"Houston, TX",Medium
+B3-5,"Phoenix, AZ",Low
+B3-6,"Philadelphia, PA",Medium
+B3-7,"San Antonio, TX",Low

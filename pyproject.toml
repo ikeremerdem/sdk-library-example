@@ -1,0 +1,9 @@
+[project]
+name = "sdk-library"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mostlyai[local]>=5.2.5",
+]
